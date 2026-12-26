@@ -1,0 +1,8 @@
+{
+  "name": "Crystal ray",
+  "description": "Raytracer WebGL2 in tempo reale con riflessioni, ombre e camera FPS controllabile con WASD, Spazio/Shift e mouse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
